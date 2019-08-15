@@ -1,4 +1,4 @@
-## Why we have a process
+## Why We have a Process
 
 We need a process for coordinating a development team. We have multiple goals for our development process:
 
