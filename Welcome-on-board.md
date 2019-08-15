@@ -6,7 +6,7 @@ This is the top-level Wiki for the WeDevelop Guidelines. Most of the content is 
 
 #### Process
 
-* [Dev process overview](https://github.com/stan-dev/stan/wiki/Developer-process-overview)
+* [Development process overview](https://github.com/WeDevelop-ARG/full-stack-beginner-program/wiki/Development-process-overview)
 * [Git process](https://github.com/stan-dev/stan/wiki/Dev:-Git-Process)
 
 #### New Functions
