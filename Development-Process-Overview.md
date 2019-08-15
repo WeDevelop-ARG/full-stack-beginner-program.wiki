@@ -83,7 +83,7 @@ Fourth, push the result of the merge so that the changes are available to GitHub
 
 Fifth, create the pull request through GitHub.
 
-**Note:** be aware that force-pushing is a highly dangerous and unclean solution when you’re working in a shared repository so try to don't force push. Force pushing can corrupt your pull request.
+**Note:** be aware that force-pushing is a highly dangerous and unclean solution when you’re working in a shared repository so don't force push on opened PR's. Force pushing can corrupt your pull request.
 
 #### 5.3 Pull Requests that Pass Review
 
