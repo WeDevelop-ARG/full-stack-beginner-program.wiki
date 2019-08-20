@@ -2,8 +2,9 @@ This is the top-level Wiki for the WeDevelop guidelines. Most of the content is 
 
 ## Meetings
 #### Stand-up
-- [Stand-up Rules](https://github.com/WeDevelop-ARG/full-stack-beginner-program/wiki/Stand-up-Rules)
-#### Wrap-up
+- [Stand-up meeting guide](https://github.com/WeDevelop-ARG/full-stack-beginner-program/wiki/Stand-up-Rules)
+#### Internal demo
+- [Internal demo meeting guide](https://github.com/WeDevelop-ARG/full-stack-beginner-program/wiki/Internal-demo-meeting-guide)
 
 ## Development Process
 #### Process
