@@ -2,12 +2,12 @@
 
 The stand-up meeting should not last longer than 15 minutes. Every participant's turn should last around 2 or 3 minutes ideally.
 
-## Participants should focus on these three questions:
+## Participants should focus on these three questions
 What did I work on yesterday?.
 What am I working on today?.
 What issues are blocking me?.
 
-## Things to take into consideration:
+## Things to take into consideration
 * Avoid turning up late.
 * In a stand-up, each team member should be prepared to succinctly answer the three questions cited above, in order, ideally.
 * Share information as concisely as possible.
