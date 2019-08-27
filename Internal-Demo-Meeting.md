@@ -2,11 +2,11 @@
 
 This meeting will be ordered by teams, analysis, design, backend, frontend. There should be around 15 minutes maximum per team and 7,8 minutes per participant.
 
-## Participants should focus on this task:
+## Participants should focus on this task
 
 Keeping the rest of the team up to date with the product progress of the current sprint. This can be complemented with a visual demonstration if available.
 
-## Things to take into consideration:
+## Things to take into consideration
 
 * Avoid turning up late.
 * Each team and member should be prepared to abide by and focus on the task in question.
